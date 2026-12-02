@@ -51,14 +51,42 @@ export default function Social() {
         </div>
       </section>
 
-      {/* Hero Image */}
-      <section className="container-fluid social-banner px-0">
-        <img
-          src="/assets/vamika8.jpeg"
-          alt="Fashion editorial campaign"
-          className="social-banner-image"
-        />
-      </section>
+      
+{/* Social Creative Wall */}
+<section className="container-fluid social-banner px-0">
+  <div className="social-creative-wall">
+
+    <div className="creative-card creative-main">
+      <span className="creative-label">SOCIAL CAMPAIGNS</span>
+      <h2>CREATE.<br />CONNECT.<br /><em>INFLUENCE.</em></h2>
+      <p>Stories that make people stop scrolling.</p>
+    </div>
+
+    <div className="creative-card creative-instagram">
+      <span className="social-icon">◎</span>
+      <span>INSTAGRAM</span>
+      <strong>Visual stories<br />that connect.</strong>
+    </div>
+
+    <div className="creative-card creative-reels">
+      <span className="reels-icon">▶</span>
+      <span>REELS / 01</span>
+      <strong>Made to<br />be watched.</strong>
+    </div>
+
+    <div className="creative-card creative-content">
+      <span>CONTENT STRATEGY</span>
+      <strong>Ideas into<br />impact.</strong>
+    </div>
+
+    <div className="creative-card creative-bottom">
+      <span>THE CULTURE IS ALWAYS MOVING</span>
+      <span className="creative-arrow">↗</span>
+    </div>
+
+  </div>
+</section>
+
 
       {/* Portfolio */}
       <section className="social-portfolio container">

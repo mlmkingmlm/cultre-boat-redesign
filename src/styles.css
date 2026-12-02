@@ -1132,3 +1132,132 @@ section {
     font-size: 9px;
   }
 }
+
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a.active {
+  color: #c9a46a;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: #c9a46a;
+}
+
+
+.social-creative-wall {
+  min-height: 520px;
+  padding: 35px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  background: #111b38;
+}
+
+.creative-card {
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.creative-main {
+  grid-row: span 2;
+  background: #d7a88c;
+  color: #17203b;
+}
+
+.creative-main h2 {
+  font-size: clamp(42px, 6vw, 78px);
+  line-height: .95;
+  font-weight: 800;
+}
+
+.creative-main h2 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.creative-instagram {
+  background: linear-gradient(135deg, #e9a7a0, #8e5a87);
+}
+
+.creative-reels {
+  background: #d6c5a7;
+  color: #17203b;
+}
+
+.creative-content {
+  background: #82918c;
+}
+
+.creative-bottom {
+  grid-column: span 2;
+  background: #c3a16e;
+  color: #17203b;
+  flex-direction: row;
+  align-items: center;
+}
+
+.creative-card strong {
+  font-size: clamp(22px, 3vw, 36px);
+  line-height: 1.1;
+}
+
+.creative-label,
+.creative-card > span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.social-icon {
+  font-size: 45px !important;
+}
+
+.reels-icon {
+  font-size: 38px !important;
+}
+
+.creative-arrow {
+  font-size: 35px !important;
+}
+
+@media (max-width: 767px) {
+  .social-creative-wall {
+    padding: 16px;
+    min-height: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 280px 180px 180px;
+    gap: 10px;
+  }
+
+  .creative-main {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .creative-card {
+    padding: 18px;
+  }
+
+  .creative-bottom {
+    grid-column: span 2;
+  }
+}
+

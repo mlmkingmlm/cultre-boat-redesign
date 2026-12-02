@@ -1,5 +1,6 @@
+
 import { useState } from "react";
-import { ArrowUpRight, Link, Menu, X } from "lucide-react";
+import { ArrowUpRight, Menu, X } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
 export default function Header() {
@@ -10,7 +11,12 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container nav">
-        <NavLink className="logo" to={"/"} onClick={closeMenu} aria-label="Cultre Boat home">
+        <NavLink
+          className="logo"
+          to="/"
+          onClick={closeMenu}
+          aria-label="Cultre Boat home"
+        >
           CULTRE BOAT
           <span>CREATIVE STUDIO</span>
         </NavLink>
@@ -25,12 +31,31 @@ export default function Header() {
           {menuOpen ? <X size={23} /> : <Menu size={23} />}
         </button>
 
-        <nav className={`nav-links ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">
-          <NavLink to="/">Home</NavLink>
-          <NavLink to="/social">Social</NavLink>
+
+        <nav
+          className={`nav-links ${menuOpen ? "is-open" : ""}`}
+          aria-label="Main navigation"
+        >
+          <NavLink
+            to="/"
+            end
+            onClick={closeMenu}
+            className={({ isActive }) => isActive ? "active" : ""}
+          >
+            Home
+          </NavLink>
+
+          <NavLink
+            to="/social"
+            onClick={closeMenu}
+            className={({ isActive }) => isActive ? "active" : ""}
+          >
+            Social
+          </NavLink>
         </nav>
 
-        <a className="nav-cta" href="#contact">
+
+        <a className="nav-cta" href="#contact" onClick={closeMenu}>
           Start a project <ArrowUpRight size={15} />
         </a>
       </div>
