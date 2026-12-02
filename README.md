@@ -1,51 +1,101 @@
-# Cultre Boat Homepage — React Prototype
+# Cultre Boat – Website Redesign
 
-A React + Vite implementation of the approved homepage concept.
+A modern, responsive website redesign for **Cultre Boat**, focused on improving the user experience, visual presentation, and navigation for new visitors.
 
-## Run locally
+## 🚀 Live Demo
 
-1. Install Node.js (LTS).
-2. Extract this project folder.
-3. Open a terminal in the project folder.
-4. Run:
+[View Live Website](https://cultre-boat-redesign-wheat.vercel.app/)
+
+## 📂 GitHub Repository
+
+[View Source Code](https://github.com/mlmkingmlm/cultre-boat-redesign)
+
+## 📌 Project Overview
+
+This project was developed as part of the Cultre Boat Web Developer Assignment. The goal was to redesign two existing pages to create a more engaging, intuitive, and responsive experience.
+
+### Pages Redesigned
+
+**1. Homepage**
+- Improved hero section with clear brand messaging.
+- Enhanced typography, spacing, and visual hierarchy.
+- Improved navigation and call-to-action placement.
+- Responsive layout for different screen sizes.
+
+**2. Social Page**
+- Created a more engaging social portfolio layout.
+- Added category-based filtering.
+- Improved client presentation.
+- Enhanced the client gallery/modal experience.
+- Added a creative social media showcase section.
+
+## ✨ Key Features
+
+- Responsive design for desktop, tablet, and mobile.
+- Mobile-friendly navigation with toggle functionality.
+- Active navigation state highlighting.
+- Category-based social portfolio filtering.
+- Interactive client gallery modal.
+- Reusable React components.
+- Smooth and intuitive user experience.
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- React Router DOM
+- Bootstrap
+- CSS3
+- Lucide React Icons
+- Vite
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mlmkingmlm/cultre-boat-redesign.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd cultre-boat-redesign
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-5. Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL displayed in your terminal.
 
-## Production build
+## 📱 Responsive Design
 
-```bash
-npm run build
-npm run preview
-```
+The website is designed to provide a consistent experience across:
+- Desktop
+- Tablet
+- Mobile devices
 
-The production files are generated in `dist/`.
+## 🚀 Deployment
 
-## Project structure
+The project is deployed on **Vercel**.
 
-```text
-src/
-  components/
-    About.jsx
-    Contact.jsx
-    Footer.jsx
-    Header.jsx
-    Hero.jsx
-    Services.jsx
-    Work.jsx
-  App.jsx
-  data.js
-  main.jsx
-  styles.css
-```
+Live URL: https://cultre-boat-redesign-wheat.vercel.app/
 
-## Notes
+## 👨‍💻 Developer
 
-- This is a frontend assignment prototype, not an official Cultre Boat website.
-- Portfolio imagery is illustrative and loaded from Unsplash.
-- Confirm the correct company contact email and replace placeholder copy/images with verified company material before final submission.
-- The navigation and mobile menu work; the contact CTA opens an email draft.
+**Naveen Kumar**
+
+- GitHub: [@mlmkingmlm](https://github.com/mlmkingmlm)
+
+---
+
+Developed as part of the Cultre Boat Web Developer Assignment.
